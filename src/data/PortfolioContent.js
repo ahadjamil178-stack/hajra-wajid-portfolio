@@ -327,7 +327,7 @@ export const PortfolioContent = {
   },
 
   footer: {
-    brand: "U-Grow.",
+    brand: "Hajra Wajid",
     text: "Empowering communities through creative design and purposeful visual communication.",
     links: [
       { label: "Home", href: "#home" },
@@ -340,7 +340,7 @@ export const PortfolioContent = {
   },
 
   navbar: {
-    brand: "U-Grow",
+    brand: "Hajra Wajid",
     links: [
       { label: "About", href: "#about" },
       { label: "Skills", href: "#skills" },
