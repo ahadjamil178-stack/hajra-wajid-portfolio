@@ -336,7 +336,7 @@ export const PortfolioContent = {
       { label: "Contact", href: "#contact" },
     ],
     copyright: "All rights reserved.",
-    heart: "Made with ❤️ By U-Grow Design",
+    heart: "Made with ❤️ By Hajra Wajid Design",
   },
 
   navbar: {
